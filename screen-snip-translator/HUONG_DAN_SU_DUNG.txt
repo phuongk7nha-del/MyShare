@@ -1,0 +1,27 @@
+========================================
+  SCREEN SNIP TRANSLATOR - HƯỚNG DẪN
+========================================
+
+1. CÁCH MỞ ỨNG DỤNG
+   - Giải nén toàn bộ thư mục chứa file ScreenSnipTranslator.exe.
+   - Bấm đúp vào ScreenSnipTranslator.exe để chạy (không cần cài Python).
+   - Ứng dụng sẽ chạy ngầm và hiện biểu tượng xanh ở khay hệ thống (góc phải thanh Taskbar, bấm mũi tên ^ nếu bị ẩn).
+   - Lưu ý: Nếu Windows Defender SmartScreen hiện cảnh báo file mới tải về, bấm "More info" -> "Run anyway".
+
+2. PHÍM TẮT QUÉT & DỊCH
+   - Bấm Alt + Shift + S (hoặc phím dự phòng Ctrl + Alt + Z).
+   - Kéo chuột trái chọn vùng chữ trên màn hình để nhận diện và dịch ngay.
+   - Bấm Esc bất cứ lúc nào để hủy chọn vùng hoặc đóng cửa sổ kết quả.
+
+3. SỬ DỤNG CỬA SỔ KẾT QUẢ (POPUP)
+   - Nút VI / EN: Chuyển nhanh ngôn ngữ dịch sang Tiếng Việt hoặc Tiếng Anh (tự động lưu làm mặc định vào config.json).
+   - Nút Copy: Sao chép nhanh bản dịch vào clipboard.
+   - Kéo di chuyển: Nhấn giữ chuột trái vào thanh tiêu đề ("⠿ Đích: VI/EN") để kéo popup đi mọi nơi trên màn hình.
+   - Chuột phải biểu tượng dưới khay hệ thống để: Quét dịch ngay, đổi ngôn ngữ đích VI/EN, hoặc chọn Quit để thoát hẳn.
+
+4. DỊCH NGỮ CẢNH AI BẰNG GEMINI (TÙY CHỌN)
+   - Mặc định app đã dịch sẵn không cần API key.
+   - Nếu muốn dịch mượt và tự nhiên hơn theo ngữ cảnh bằng Gemini AI:
+     1) Lấy khóa miễn phí (dạng AIza...) tại: https://aistudio.google.com/apikey
+     2) Mở file config.json cùng thư mục với ScreenSnipTranslator.exe bằng Notepad.
+     3) Dán khóa vào trường "gemini_api_key": "AIza..." rồi lưu lại (không cần mở lại app).

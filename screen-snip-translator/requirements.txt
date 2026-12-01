@@ -1,0 +1,6 @@
+PyQt6
+keyboard
+mss
+Pillow
+winocr
+deep-translator
